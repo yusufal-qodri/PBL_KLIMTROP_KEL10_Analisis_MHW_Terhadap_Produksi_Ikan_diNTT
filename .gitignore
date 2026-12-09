@@ -13,12 +13,17 @@ env/
 venv/
 ENV/
 
-# OS generated files
+# OS & Google Drive virtual files
 .DS_Store
 Thumbs.db
 desktop.ini
 */desktop.ini
 */**/desktop.ini
+*.gsheet
+*.gdoc
+*.gslides
+*.gdraw
+*.gform
 
 # Large scientific data files & archives
 *.nc
